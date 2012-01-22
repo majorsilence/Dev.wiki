@@ -1,0 +1,1 @@
+Print a few sentences to the console.  Show how to do this using console, visual studio and monodevelop.
