@@ -2,9 +2,9 @@ Setting Culture program wide and the implications of dealing with multiple cultu
 
 Dim DateFormat As String = "MM/dd/yyyy"
 
-``vb
+```vb
 Dim info As New Globalization.CultureInfo("en-CA")
 info.DateTimeFormat.ShortDatePattern = DateFormat
 'info.NumberFormat =
 Threading.Thread.CurrentThread.CurrentCulture = info
-``
+```
