@@ -1,0 +1,4 @@
+Integer
+String
+Decimal
+Boolean
