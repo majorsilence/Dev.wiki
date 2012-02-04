@@ -1,1 +1,1 @@
-Welcome to the VB-Notes wiki!
+Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.  You should also check out my c# notes.
