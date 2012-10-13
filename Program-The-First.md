@@ -18,5 +18,9 @@ System.Console.WriteLine("Hello World")
 See the screenshot below for how this should look or see the example code with link above.
 
 
+# Enable Option Script
+To enable option strict right click the project in mono develop and select "Options"
 ![Menu](Chapter001-Application-001.png)
 
+Once the options are opened go to the 
+![Properties](Chapter001-Application-002.png)
