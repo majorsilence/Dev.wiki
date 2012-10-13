@@ -1,10 +1,14 @@
 Variables are the basic working blocks in code.  You use variables to hold values.  There are several different variable types but in this lesson we will cover only four of them.
 
+To see the example code that goes along with lesson go to [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/BasicVariables/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/BasicVariables/Application.vb).
+
 To declare a variable you use the language keyword "Dim" used with a name and "As".  So if you want a string called "Hello World" named TestVariable you would declare it like this.
 
 ```vb.net
 Dim TestVariable As String = "Hello World"
 ```
+
+This example declares a variable and assigns a value at the same time.  However you can declare a variable without assigning value.  The value can always be assigned later.  A good general rule is only declare a variable when it is ready to be used (assigned) when possible.
 
 * Integer - are like whole numbers but can contain negatives
 * String - contain multiple characters
@@ -16,7 +20,15 @@ So integers are like whole numbers but can contain negatives.  So they have nega
 
 For example -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5 are all integer values.  
 
-D
+To declare an integer you can do this.
 
+```vb.net
+Dim i As Integer
+```
+This example creates a new variable of type Integer name i.  It does not assign any value to i.  To assign a value to i you can do it like this.
 
-See: [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/BasicVariables/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/BasicVariables/Application.vb)
+```vb.net
+i=1
+```
+
+Now the value of i is 1.
