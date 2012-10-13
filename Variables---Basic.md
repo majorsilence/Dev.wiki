@@ -63,4 +63,28 @@ If we want to see the value of a variable printed to the console we can write.
 System.Console.WriteLine("The value of s is: " & s)
 ```
 
+We see here that s is value is append to the string "The value of s is: " and then printed to the console as "The value of s is: purple monkey dishwasher".  You can append any string to any other string at any time using the & symbol.
+
 ## StringBuilder
+If you are appending to a string again and again or changing it value over and over again this can become very slow.  String operations like this can be speed up using the StringBuilder class.  I will not go into detail here but you can read more at http://blogs.msdn.com/b/irenak/archive/2005/11/28/497420.aspx.
+
+To use a string builder you need to initial System.Text.StringBuilder.
+
+```vb.net
+Dim builder As New System.Text.StringBuilder
+builder.Append("Hello Word ")
+builder.Append("Peter.  ")
+builder.Append("Have a good day.")
+
+System.Console.WriteLine(builder.ToString)
+```
+
+This will print "Hello World Peter.  Have a good day.".
+
+What this does is keep adding to a buffer and when you call the ToString method it finally creates a string.   This is much faster then concatenating the string together with 
+
+```
+System.Console.WriteLine("Hello World " & "Peter.  " & "Have a good day.")
+```
+
+This example probably is not faster but if you did this with 100 000 strings the string builder would be much faster.
