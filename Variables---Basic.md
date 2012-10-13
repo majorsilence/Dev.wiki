@@ -88,3 +88,25 @@ System.Console.WriteLine("Hello World " & "Peter.  " & "Have a good day.")
 ```
 
 This example probably is not faster since it is so tiny but if you did this with 100 000 strings the string builder would be much faster.
+
+# Decimals
+Decimals are used when you need numeric values that contain decimals places.  It is essential if you are doing financial calculations that you use decimals and no other data type.  See the section [Doubles are Bad - Financial Calculations](https://github.com/majorsilence/VB-Notes/wiki/Doubles-are-Bad) for more details.
+
+For example -5.32, -4.76, -3.7654, -2.1, -1.343, 0.13, 1.786555, 2.2, 3.765, 4.22, 5.3446 are all decimal values.  
+
+To declare a decimal you can do this.
+
+```vb.net
+Dim d As Decimal
+```
+This example creates a new variable of type Decimal with the name d.  It does not assign any value to d.  To assign a value to d you can do it like this.
+
+```vb.net
+d=5.437D
+```
+Now the value of d is 5.437.
+
+```vb.net
+d=2.55
+```
+Now the value of d is 2.55.  As shown above variables in function can always be reassigned new values
