@@ -15,4 +15,8 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
 * [Fuctions](https://github.com/majorsilence/VB-Notes/wiki/0012-Functions)
 * [Conditionals - If and Else](https://github.com/majorsilence/VB-Notes/wiki/0013-If-and-Else)
 * [Reading and Writing Files](https://github.com/majorsilence/VB-Notes/wiki/0014-Reading-and-Writing-Files)
-* 
+* [Data Validation](https://github.com/majorsilence/VB-Notes/wiki/0015-Data-Validation)
+* [Error Handling](https://github.com/majorsilence/VB-Notes/wiki/0016-Error-Handling)
+* [Objects](https://github.com/majorsilence/VB-Notes/wiki/0017-Objects)
+* [Multiple Project Program](https://github.com/majorsilence/VB-Notes/wiki/0018-Multiple-Project-Program)
+* [Automated Testing - NUnit](https://github.com/majorsilence/VB-Notes/wiki/0019-Automated-Testing)
