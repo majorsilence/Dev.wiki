@@ -33,3 +33,4 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [MySQL](https://github.com/majorsilence/VB-Notes/wiki/0107-MySQL)
     * [MSSQL 2008 and 2012](https://github.com/majorsilence/VB-Notes/wiki/0108-MS-SQL-2008)
     * [Microsoft Server Management Objects - Windows Platform Only](https://github.com/majorsilence/VB-Notes/wiki/0109-Microsoft-Server-Management-Objects)
+    * [Audit Database Changes - In Code](https://github.com/majorsilence/VB-Notes/wiki/0110-Database-Audit-Changes)
