@@ -20,4 +20,3 @@ See the screenshot below for how this should look or see the example code with l
 
 ![Menu](Chapter001-Application-001.png)
 
-![Properties](Chapter001-Application-002.png)
