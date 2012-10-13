@@ -24,3 +24,5 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Threading - Multiple Processes](https://github.com/majorsilence/VB-Notes/wiki/0020-Multiple-Processes-at-One-Time-(Threading))
 * Section 2
     * [Globalization](https://github.com/majorsilence/VB-Notes/wiki/0100-Globalization)
+    * [Rounding](https://github.com/majorsilence/VB-Notes/wiki/0101-Rounding)
+    * [Doubles are Bad - Financial Calculations](https://github.com/majorsilence/VB-Notes/wiki/0102-Doubles-are-Bad)
