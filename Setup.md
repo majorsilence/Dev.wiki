@@ -2,8 +2,8 @@ Whether using monodevelop or visual studio you will need to turn Option Strict O
 
 I will not be giving detailed instructions on how to install the required software.  I am going to assume you know how to install software and if you cannot you are reading the wrong book.  Follow the links below to get you started.  If they are broken do a google search for the product and you should be able to find them.  Each product linked below is free to use and monodevelop is open source.
 
-Windows - Install visual studio express 2012 for windows desktop.
-http://www.microsoft.com/visualstudio/eng/products/visual-studio-express-for-windows-desktop
+Windows - Install visual studio express 2012 for windows desktop 
+http://www.microsoft.com/visualstudio/eng/products/visual-studio-express-for-windows-desktop.
 Or try mono develop http://monodevelop.com/Download.
 
 Linux - Install MonoDevelop and vbnc.
