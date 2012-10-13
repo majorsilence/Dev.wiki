@@ -48,9 +48,9 @@ Dim s As String
 This example creates an empty string called s.  This string has no value
 
 To assign the value "hello world" to the variable s we would do.
-'''vb.net
+```vb.net
 s = "hello world"
-'''
+```
 
 The value of the variable can be reassigned at any time so if we want to change the value to "purple monkey dishwasher" just do the same as above put with the new string.
 
