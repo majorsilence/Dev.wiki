@@ -10,3 +10,9 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
 * [Generic Lists and Arrays](https://github.com/majorsilence/VB-Notes/wiki/0006-ArrayList)
 * [For - Loop](https://github.com/majorsilence/VB-Notes/wiki/0008-Loops-For)
 * [For Each - Loop](https://github.com/majorsilence/VB-Notes/wiki/0009-Loops-For-Each)
+* [While - Loop](https://github.com/majorsilence/VB-Notes/wiki/0010-Loops-While)
+* [Basic Functions](https://github.com/majorsilence/VB-Notes/wiki/0011-Functions-Basic)
+* [Fuctions](https://github.com/majorsilence/VB-Notes/wiki/0012-Functions)
+* [Conditionals - If and Else](https://github.com/majorsilence/VB-Notes/wiki/0013-If-and-Else)
+* [Reading and Writing Files](https://github.com/majorsilence/VB-Notes/wiki/0014-Reading-and-Writing-Files)
+* 
