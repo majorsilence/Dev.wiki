@@ -43,3 +43,7 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Custom Events](https://github.com/majorsilence/VB-Notes/wiki/0117-Custom-Events)
     * [XML](https://github.com/majorsilence/VB-Notes/wiki/0118-XML)
     * [Resource Files](https://github.com/majorsilence/VB-Notes/wiki/0119-Resource-Files)
+* Section 3
+    * Winforms
+    * XWT
+    * GTK#
