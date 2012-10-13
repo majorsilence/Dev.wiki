@@ -1,10 +1,21 @@
 The first application you will write will print a few sentences to the console.
 
-The first thing you need to know is that visual basic applications need to have a Main function.  There should only be one main function in an application.  The main function tell the compiler where the program should start.  The main function needs to be declared as "Shared".  A shared function can be called directly without creating an instance of the class that is in.   It is the equivalent of a static function in c, c++, or c#. There will be more on that when we get to the chapter on Objects.  
+To see the example code that goes along with lesson go to [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ProgramTheFirst/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ProgramTheFirst/Application.vb).
 
-  Show how to do this using console, visual studio and monodevelop.
+The first thing you need to know is that visual basic applications need to have a Main function.  There should only be one main function in an application.  The main function tell the compiler where the program should start.  The main function needs to be declared as "Shared".  A shared function can be called directly without creating an instance of the class that is in.   It is the equivalent of a static function in c, c++, or c#. There will be more on that when we get to the chapter on [Objects](https://github.com/majorsilence/VB-Notes/wiki/Objects).  
 
-See: [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ProgramTheFirst/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ProgramTheFirst/Application.vb)
+To declare the main function create a new file called Application and write the following inside the class declartion.
+```vb.net
+Public Shared Sub Main()
+End Sub
+```
+
+To print information to the console you use the System.Console.WriteLine function.  If you want to write "Hello World" to the console you would do it like this.
+```vb.net
+System.Console.WriteLine("Hello World")
+```
+
+
 
 ![Menu](Chapter001-Application-001.png)
 
