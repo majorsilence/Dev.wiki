@@ -22,4 +22,4 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
 * [Automated Testing - NUnit](https://github.com/majorsilence/VB-Notes/wiki/0019-Automated-Testing)
 * [Threading - Multiple Processes](https://github.com/majorsilence/VB-Notes/wiki/0020-Multiple-Processes-at-One-Time-(Threading))
 * Section 2
-** [Globalization](https://github.com/majorsilence/VB-Notes/wiki/0100-Globalization)
+    * [Globalization](https://github.com/majorsilence/VB-Notes/wiki/0100-Globalization)
