@@ -16,7 +16,7 @@ This example declares a variable and assigns a value at the same time.  However 
 * Boolean - is true or false
 
 # Integers
-So integers are like whole numbers but can contain negatives.  So they have negatives, zero, or positives.
+Integers are like whole numbers but can contain negatives.  So they have negatives, zero, or positives.
 
 For example -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5 are all integer values.  
 
@@ -30,5 +30,37 @@ This example creates a new variable of type Integer name i.  It does not assign 
 ```vb.net
 i=1
 ```
-
 Now the value of i is 1.
+
+```vb.net
+i=2
+```
+Now the value of i is 2.
+
+# Strings
+Strings can hold any value.  They can have letters, numbers, special characters.  They can be long or short
+
+To declare a string you can do this.
+
+```vb.net
+Dim s As String
+```
+This example creates an empty string called s.  This string has no value
+
+To assign the value "hello world" to the variable s we would do.
+'''vb.net
+s = "hello world"
+'''
+
+The value of the variable can be reassigned at any time so if we want to change the value to "purple monkey dishwasher" just do the same as above put with the new string.
+
+```vb.net
+s = "purple monkey dishwasher"
+```
+
+If we want to see the value of a variable printed to the console we can write.
+```vb.net
+System.Console.WriteLine("The value of s is: " & s)
+```
+
+## StringBuilder
