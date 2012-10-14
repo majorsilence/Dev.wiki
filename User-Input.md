@@ -34,4 +34,6 @@ To read a decimal to this.
 Dim d As Integer = CDec(Console.ReadLine())
 ```
 
-You would do the same thing for any type that you wish to read in.  Be careful though because attempting to cast an invalid value will through an exception and crash the program.
+You would do the same thing for any type that you wish to read in.  Be careful though because attempting to cast an invalid value will through an exception and crash the program.  Later in the lesson on [Error Handling](https://github.com/majorsilence/VB-Notes/wiki/Error-Handling) you will learn to handle errors.
+
+# Screenshot
