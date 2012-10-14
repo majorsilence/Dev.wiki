@@ -113,5 +113,7 @@ Now the value of d is 2.55.  As shown above variables in function can always be 
 
 # Booleans
 
+# Screenshot
 
+This screenshot shows the output of the example application when it is run.
 ![Basic variable example application](images/BasicVariablesApplication.png)
