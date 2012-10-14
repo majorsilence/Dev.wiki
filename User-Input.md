@@ -16,8 +16,8 @@ If you want to read a different type such as as Integer or Decimal you will need
 * CDbl - cast to double
 * CInt - cast to integer
 * CDate - cast to date
-* [CType](http://msdn.microsoft.com/en-us/library/4x2877xb(v=vs.100).aspx)(value, type) - convert any value to any support type
-* [DirectCast](http://msdn.microsoft.com/en-us/library/7k6y2h6x(v=vs.100).aspx)(value, type) - convert any value to any supported type
+* <a href="http://msdn.microsoft.com/en-us/library/4x2877xb(v=vs.100).aspx">CType</a>(value, type) - convert any value to any support type
+* <a href="http://msdn.microsoft.com/en-us/library/7k6y2h6x(v=vs.100).aspx">DirectCast</a>(value, type) - convert any value to any supported type
 * <a href="http://msdn.microsoft.com/en-us/library/system.convert(v=vs.90).aspx">Convert</a> - Class used to convert various types.
 
 Read the provided links on CType and DirectCast for the differences between the two.  One important note is that when casting you need to make sure the value you are casting will be a valid type.  You should also browse the documentation on the convert  class to see all the provided casting functionality.
