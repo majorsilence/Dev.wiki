@@ -36,3 +36,32 @@ System.Console.WriteLine(c)
 ```
 
 # DateTime
+DateTime variables can hold a date and time value.  If you just want a date you can also use Date instead of DateTime.
+
+To declare a DateTime you do this.
+
+```vb.net
+Dim t As DateTime
+```
+This example creates a new variable of type DateTime named t.  It does not assign any value to t.  To assign a value to t you can do it like this.
+
+```vb.net
+t=DateTime.Now
+```
+This assigns the current date and time to the variable t.
+
+If you want to assign a specific date such as 01 may 2012, do it like this.
+
+```vb.net
+t=New DateTime(2012, 5, 1)
+```
+Now the date of t would now be 01 May 2012 with a time of 00:00:00.
+
+If you want to print the date to the console you can use several of its functions to print in different formats.
+
+```vb.net
+System.Console.WriteLine(t.ToString)
+System.Console.WriteLine(t.ToShortDateString)
+```
+
+There are several other functions that can lookup and use but generally I found those are the two that I use most often.
