@@ -112,6 +112,26 @@ d=2.55
 Now the value of d is 2.55.  As shown above variables in function can always be reassigned new values
 
 # Booleans
+Booleans are variables that can be either True or False.  That is all they hold.
+
+To declare a boolean you can do this.
+
+```vb.net
+Dim b As Boolean
+```
+This example creates a new variable of type Boolean named b.  It does not assign any value to b.  To assign a value to b you can do it like this.
+
+```vb.net
+b=True
+```
+Now the value of b is True.
+
+```vb.net
+b=False
+```
+Now the value of b is False.
+
+There is no other value that a boolean can hold.  If you do not set a value a boolean will default to False.
 
 # Screenshot
 
