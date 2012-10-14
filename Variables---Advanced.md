@@ -91,3 +91,32 @@ Like any other variable type you can print the variable to the console using lik
 ```vb.net
 System.Console.WriteLine(d)
 ```
+
+#Objects
+Objects are a base type that all other objects are derived from.  This means that any other variable no matter the type can be assigned to an object.
+
+To declare an object you do this.
+
+```vb.net
+Dim o As Object
+```
+This example creates a new variable of type Object named o.  It does not assign any value to o.  To assign a value to o you can do it like this.
+
+```vb.net
+o="A"c
+```
+Now the value of o is A.  The type is Char stored in the object.  If we assign an integer.
+```vb.net
+o=120
+```
+Now the value of o is 120 and the type of the stored value is an Integer
+
+We can do the same by assigning strings, decimals, doubles, or any other type or object into an object of type Object.
+
+If we print the object when assigned an integer it will print the integer.  If we print when it is assigned char it will print the char and so on with the other variable types.
+
+```vb.net
+System.Console.WriteLine(o)
+```
+
+Generally I suggest avoiding the Object type as it defeats type checking that a compiler does and in my experience causes a lot of run time errors.  The runtime errors are caused when code attempts to do an operation on the object that is not supported by the stored variable type.  If we declare the type we want to use in code the compiler can do all the checks that are needed when the program is complied.
