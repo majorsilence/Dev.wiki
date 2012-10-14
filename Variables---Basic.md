@@ -110,3 +110,8 @@ Now the value of d is 5.437.
 d=2.55
 ```
 Now the value of d is 2.55.  As shown above variables in function can always be reassigned new values
+
+# Booleans
+
+
+![Basic variable example application](images/BasicVariablesApplication.png)
