@@ -49,3 +49,8 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * Winforms
     * XWT
     * GTK#
+* Section 6 - Services
+    * Windows Service
+    * Linux Daemon
+    * Web Services - ServiceStack
+    * Asp.Net
