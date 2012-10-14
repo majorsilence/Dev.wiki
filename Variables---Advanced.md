@@ -64,4 +64,30 @@ System.Console.WriteLine(t.ToString)
 System.Console.WriteLine(t.ToShortDateString)
 ```
 
-There are several other functions that can lookup and use but generally I found those are the two that I use most often.
+There are several other functions that can be looked up and used but generally I find these are the two that I use most often.
+
+# Doubles
+Doubles are variables that hold numeric values with decimal places.  They are similar to the decimal variable type but are less accurate and accumulate rounding errors when calculations are performed.  See the lesson [Doubles are Bad - Financial Calculations](https://github.com/majorsilence/VB-Notes/wiki/Doubles-are-Bad) for more information on this. 
+
+To declare a double you do this.
+
+```vb.net
+Dim d As Double
+```
+This example creates a new variable of type Double named d.  It does not assign any value to d.  To assign a value to d you can do it like this.
+
+```vb.net
+d=5.555567
+```
+Now the value of d is 5.555567.
+
+```vb.net
+d=2.1
+```
+Now the value of d is 2.1.
+
+Like any other variable type you can print the variable to the console using like this.
+
+```vb.net
+System.Console.WriteLine(d)
+```
