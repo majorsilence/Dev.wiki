@@ -33,6 +33,7 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [SQLite](https://github.com/majorsilence/VB-Notes/wiki/SQLite)
     * [MySQL](https://github.com/majorsilence/VB-Notes/wiki/MySQL)
     * [MSSQL 2008 and 2012](https://github.com/majorsilence/VB-Notes/wiki/MS-SQL-2008)
+    * Postgresql
     * [Microsoft Server Management Objects - Windows Platform Only](https://github.com/majorsilence/VB-Notes/wiki/Microsoft-Server-Management-Objects)
     * [Audit Database Changes - In Code](https://github.com/majorsilence/VB-Notes/wiki/Database-Audit-Changes)
 * Section 4
