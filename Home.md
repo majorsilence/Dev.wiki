@@ -8,7 +8,7 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Advanced Variables](https://github.com/majorsilence/VB-Notes/wiki/Variables---Advanced)
     * [User Input - Console](https://github.com/majorsilence/VB-Notes/wiki/User-Input)
     * [Calculations](https://github.com/majorsilence/VB-Notes/wiki/Calculations)
-    * [Generic Lists and Arrays](https://github.com/majorsilence/VB-Notes/wiki/Arrays,-Array-Lists,-Generic-Lists)
+    * [Generic Lists and Arrays](https://github.com/majorsilence/VB-Notes/wiki/Arrays,-Array-and-Generic-Lists)
     * [For - Loop](https://github.com/majorsilence/VB-Notes/wiki/Loops-For)
     * [For Each - Loop](https://github.com/majorsilence/VB-Notes/wiki/Loops-For-Each)
     * [While - Loop](https://github.com/majorsilence/VB-Notes/wiki/Loops-While)
