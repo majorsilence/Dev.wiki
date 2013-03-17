@@ -98,12 +98,22 @@ a.Add(1)
 Since 1 is an integer it cannot be added to the list and the code will not compile.
 
 # Arrays
+Arrays is a basic type in the language, fixed length but can be re-sized (ReDim), and if declared with a type can only hold one type.
+
+The following example will declare an array with a length of 3 of type string.  Only three positions will be availble and they must all hold string.
+
+```vb.net
 Dim b(3) As String
 b(0) = "String One"
 b(1) = "String Two"
 b(2) = "String Three"
-System.Console.WriteLine("String Array")
+```
+
+To print the values to the console can be done like this:
+```vb.net
 System.Console.WriteLine("b(0) " & b(0))
 System.Console.WriteLine("b(1) " & b(1))
 System.Console.WriteLine("b(2) " & b(2))
-System.Console.WriteLine("")
+```
+
+As can be seen arrays are access like list, the array name and the position such as a(0).
