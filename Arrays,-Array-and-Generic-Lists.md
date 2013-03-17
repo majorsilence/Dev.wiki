@@ -62,6 +62,48 @@ System.Console.WriteLine("a(3) type " & a(3).GetType().ToString)
 The type that will be printed from this is "System.Decimal"
 
 # Generic List
+Before using Generic lists the following namespace must be imported.
+```vb.net
+Imports System.Collections.Generic
+```
 
+To use a generic list you declare a new instance of List and specify the type.  For example if to create to create a list of strings the following code is used.
+```vb.net
+Dim a As New List(Of String)
+```
+What this does is create a new list.  The only values that can be added are string values.  If you try to add any other value it will not compile.  This ensures we have type safety.
+
+Following example will add three strings to the list.
+```vb.net
+a.Add("A string in the list")
+a.Add("A second string in the list")
+a.Add("You can use as many items as you want to the list")
+```
+
+Like with Array Lists to access a generic list you will use the variable name and position.  So if we want to access position 0 of list a we would use a(0).
+
+The following example will access each position in the list and print them to the console.
+```vb.net
+System.Console.WriteLine("a(0) " & a(0))
+System.Console.WriteLine("a(1) " & a(1))
+System.Console.WriteLine("a(2) " & a(2))
+```
+
+As stated above you cannot assign a type other then the one specify.  Since this list is list of string if the code tried to add an Integer or any other value type the code will not compile.
+
+**This example will not compile**
+```vb.net
+a.Add(1)
+```
+Since 1 is an integer it cannot be added to the list and the code will not compile.
 
 # Arrays
+Dim b(3) As String
+b(0) = "String One"
+b(1) = "String Two"
+b(2) = "String Three"
+System.Console.WriteLine("String Array")
+System.Console.WriteLine("b(0) " & b(0))
+System.Console.WriteLine("b(1) " & b(1))
+System.Console.WriteLine("b(2) " & b(2))
+System.Console.WriteLine("")
