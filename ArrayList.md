@@ -4,8 +4,7 @@ All three hold lists contain values.  Arrays are generally a set size but you ca
 
 The difference is ArrayLists can store multiple types while Generic lists will only contain one type.
 
-I will not be covering regular arrays.  If you want to see information on that I recommend reading the Microsoft [Arrays in Visual Basic](http://msdn.microsoft.com/en-ca/library/vstudio/wak0wfyt.aspx) documentation.
-
 For the most part normal arrays can be completely avoided.  Generally ArrayList can be avoided and a generic list can be used instead.  But if you need an array of multiple types an ArrayList works well.
 
-See:  [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/Chapter006/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/Chapter006/Application.vb)
+To see the example code that goes along with lesson go [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ArrayList/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ArrayList/Application.vb) and see 
+[https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/GenericLists-Arrays/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/GenericLists-Arrays/Application.vb).
