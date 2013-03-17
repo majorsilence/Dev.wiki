@@ -9,6 +9,13 @@ For the most part normal arrays can be completely avoided.  Generally ArrayList 
 To see the example code that goes along with lesson go [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ArrayList/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ArrayList/Application.vb) and see 
 [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/GenericLists-Arrays/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/GenericLists-Arrays/Application.vb).
 
+Note: Arrays and lists always start at position 0.  This means if there are 10 items in the list to access them you will go from 0 - 9.
+
+```
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+```
+
+
 # ArrayList
 Before using ArrayLists the the System.Collections namespace must be imported.
 ```vb.net
@@ -28,21 +35,31 @@ a.Add(343.32D)
 
 As you can see ArrayLists can be used with multiple types in the same list.  To access a value from a specific location you use the lists name and the location of the value you wish to retrieve.  For example if you want to see the value of the first position you would use a(0).
 
-This example will display the value of a(0) and then display the value type of a(0)
+This example will display the value of a(0) and then display the value type of a(0).
 ```vb.net
 System.Console.WriteLine("a(0) " & a(0).ToString)
 System.Console.WriteLine("a(0) type " & a(0).GetType().ToString)
 ```
+The type that will be printed from this is "System.String"
 
+This example will display the value of a(1) and then display the value type of a(1).
+```vb.net
 System.Console.WriteLine("a(1) " & a(1).ToString)
 System.Console.WriteLine("a(1) type " & a(1).GetType().ToString)
+```
+The type that will be printed from this is "System.Int32"
 
+This example will display the value of a(2) and then display the value type of a(2)
+```vb.net
 System.Console.WriteLine("a(2) " & a(2).ToString)
 System.Console.WriteLine("a(2) type " & a(2).GetType().ToString)
+```
+The type that will be printed from this is "System.Char"
 
+This example will display the value of a(3) and then display the value type of a(3).
 System.Console.WriteLine("a(3) " & a(3).ToString)
 System.Console.WriteLine("a(3) type " & a(3).GetType().ToString)
-
+The type that will be printed from this is "System.Decimal"
 
 # Generic List
 
