@@ -9,7 +9,7 @@ Example code https://github.com/ldtp/cobra/tree/master/Example/VB.NET/TestLdtpCl
 
 Add as reference to project C:\Program Files (x86)\VMware\CobraWinLDTP\Ldtp.dll
 
-By default LDTP listens in localhost, to listen in all ports, set environment variable LDTP_LISTEN_ALL_INTERFACE and then run WinLdtpdService.exe as an user with administrator privillage in Windows 7, else you will get exception Access Denied. 
+By default LDTP listens in localhost, to listen in all ports, set environment variable LDTP_LISTEN_ALL_INTERFACE and then run WinLdtpdService.exe as an user with administrator privileges in Windows 7, else you will get exception Access Denied. 
 
 
 **Other option** is:
