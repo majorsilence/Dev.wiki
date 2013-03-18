@@ -26,7 +26,11 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Globalization](https://github.com/majorsilence/VB-Notes/wiki/Globalization)
     * [Rounding](https://github.com/majorsilence/VB-Notes/wiki/Rounding)
     * [Doubles are Bad - Financial Calculations](https://github.com/majorsilence/VB-Notes/wiki/Doubles-are-Bad)
-* Section 3 - Reporting and Databases
+* Section 5 - User Interfaces
+    * Winforms
+    * XWT
+    * GTK#
+* Section 4 - Reporting and Databases
     * [Crystal Reports - Windows Platform Only](https://github.com/majorsilence/VB-Notes/wiki/Crystal-Reports)
     * [MyFyiReporting](https://github.com/majorsilence/VB-Notes/wiki/fyiReporting)
     * [MonoReports](https://github.com/majorsilence/VB-Notes/wiki/MonoReports)
@@ -36,7 +40,7 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * Postgresql
     * [Microsoft Server Management Objects - Windows Platform Only](https://github.com/majorsilence/VB-Notes/wiki/Microsoft-Server-Management-Objects)
     * [Audit Database Changes - In Code](https://github.com/majorsilence/VB-Notes/wiki/Database-Audit-Changes)
-* Section 4
+* Section 5
     * [Reflection](https://github.com/majorsilence/VB-Notes/wiki/Reflection)
     * [Encryption and Hashes](https://github.com/majorsilence/VB-Notes/wiki/Encryption-and-Hashes)
     * [Zip and Unzip](https://github.com/majorsilence/VB-Notes/wiki/Zip-and-Unzip)
@@ -46,10 +50,6 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Custom Events](https://github.com/majorsilence/VB-Notes/wiki/Custom-Events)
     * [XML](https://github.com/majorsilence/VB-Notes/wiki/XML)
     * [Resource Files](https://github.com/majorsilence/VB-Notes/wiki/Resource-Files)
-* Section 5 - User Interfaces
-    * Winforms
-    * XWT
-    * GTK#
 * Section 6 - Services
     * Windows Service
     * Linux Daemon
