@@ -1,4 +1,4 @@
-Loops are used when you want to repeat some code n number of times.  It can be as simple as printing text to the console multiple times or prompting a user for multiple values. 
+Loops are used when you want to repeat some code [n] number of times.  It can be as simple as printing text to the console multiple times or prompting a user for multiple values. 
 
 To see the example code that goes along with lesson go to https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/ForLoops/Application.vb.
 
@@ -9,7 +9,7 @@ For i As Integer = 0 To 100
 Next
 ```
 
-If we wanted to print from 1 - 100 you would do:
+The following example will print from 1 - 100:
 ```
 For i As Integer = 1 To 100
     System.Console.WriteLine("Loop Count: " & i.ToString)
