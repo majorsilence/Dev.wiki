@@ -2,4 +2,4 @@ Sub procedure.  Functions are used to help break up work.  This makes things eas
 
 ByRef, ByVal
 
-See: [https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/Chapter011/Application.vb](https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/Chapter011/Application.vb)
+See: https://github.com/majorsilence/VB-Notes/blob/master/VbBook1/BasicFunctions/Application.vb
