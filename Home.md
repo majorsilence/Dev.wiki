@@ -26,7 +26,7 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Globalization](https://github.com/majorsilence/VB-Notes/wiki/Globalization)
     * [Rounding](https://github.com/majorsilence/VB-Notes/wiki/Rounding)
     * [Doubles are Bad - Financial Calculations](https://github.com/majorsilence/VB-Notes/wiki/Doubles-are-Bad)
-* Section 5 - User Interfaces
+* Section 3 - User Interfaces
     * Winforms
     * XWT
     * GTK#
