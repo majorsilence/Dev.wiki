@@ -35,7 +35,7 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Automated Testing - LDTP](https://github.com/majorsilence/VB-Notes/wiki/Automated-Testing-LDTP)
 * Section 4 - Reporting and Databases
     * [Crystal Reports - Windows Platform Only](https://github.com/majorsilence/VB-Notes/wiki/Crystal-Reports)
-    * [MyFyiReporting](https://github.com/majorsilence/VB-Notes/wiki/fyiReporting)
+    * [Majorsilence Reporting](https://github.com/majorsilence/VB-Notes/wiki/fyiReporting)
     * [MonoReports](https://github.com/majorsilence/VB-Notes/wiki/MonoReports)
     * [SQLite](https://github.com/majorsilence/VB-Notes/wiki/SQLite)
     * [MySQL](https://github.com/majorsilence/VB-Notes/wiki/MySQL)
