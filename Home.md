@@ -24,6 +24,8 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Automated Testing - NUnit](https://github.com/majorsilence/VB-Notes/wiki/Automated-Testing)
     * [Threading - Multiple Processes](https://github.com/majorsilence/VB-Notes/wiki/Multiple-Processes-at-One-Time-(Threading)
     * [Globalization](https://github.com/majorsilence/VB-Notes/wiki/Globalization)
+    * [Resource Files](https://github.com/majorsilence/VB-Notes/wiki/Resource-Files)
+    * [Localization](https://github.com/majorsilence/VB-Notes/wiki/Localization)
     * [Rounding](https://github.com/majorsilence/VB-Notes/wiki/Rounding)
     * [Doubles are Bad - Financial Calculations](https://github.com/majorsilence/VB-Notes/wiki/Doubles-are-Bad)
 * Section 3 - User Interfaces
@@ -50,8 +52,6 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Internet - Downloads, Uploads](https://github.com/majorsilence/VB-Notes/wiki/Internet)
     * [Custom Events](https://github.com/majorsilence/VB-Notes/wiki/Custom-Events)
     * [XML](https://github.com/majorsilence/VB-Notes/wiki/XML)
-    * [Resource Files](https://github.com/majorsilence/VB-Notes/wiki/Resource-Files)
-    * [Localization](https://github.com/majorsilence/VB-Notes/wiki/Localization)
 * Section 6 - Services
     * Windows Service
     * Linux Daemon
