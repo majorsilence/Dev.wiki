@@ -22,7 +22,7 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
     * [Objects](https://github.com/majorsilence/VB-Notes/wiki/Objects)
     * [Multiple Project Program](https://github.com/majorsilence/VB-Notes/wiki/Multiple-Project-Program)
     * [Automated Testing - NUnit](https://github.com/majorsilence/VB-Notes/wiki/Automated-Testing)
-    * [Threading - Multiple Processes](https://github.com/majorsilence/VB-Notes/wiki/Multiple-Processes-at-One-Time-(Threading)
+    * [Threading - Multiple Processes](https://github.com/majorsilence/VB-Notes/wiki/Multiple-Processes-at-One-Time-(Threading))
     * [Globalization](https://github.com/majorsilence/VB-Notes/wiki/Globalization)
     * [Resource Files](https://github.com/majorsilence/VB-Notes/wiki/Resource-Files)
     * [Localization](https://github.com/majorsilence/VB-Notes/wiki/Localization)
