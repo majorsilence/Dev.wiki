@@ -21,7 +21,9 @@ Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.
 * Section 2
     * [Objects](https://github.com/majorsilence/VB-Notes/wiki/Objects)
     * [Multiple Project Program](https://github.com/majorsilence/VB-Notes/wiki/Multiple-Project-Program)
+    * Interfaces and Objects
     * [Automated Testing - NUnit](https://github.com/majorsilence/VB-Notes/wiki/Automated-Testing)
+    * Mocking - moq
     * [Threading - Multiple Processes](https://github.com/majorsilence/VB-Notes/wiki/Multiple-Processes-at-One-Time-(Threading))
     * [Globalization](https://github.com/majorsilence/VB-Notes/wiki/Globalization)
     * [Resource Files](https://github.com/majorsilence/VB-Notes/wiki/Resource-Files)
