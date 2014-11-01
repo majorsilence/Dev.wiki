@@ -4,12 +4,11 @@ I will not be giving detailed instructions on how to install the required softwa
 
 In general all lessons in this book will assume that you are using monodevelop.  This is to make it easier for programmers using Mac and Linux.  You can also use monodevelop on windows but for a better IDE experience you can use visual studio.
 
-Windows - Install visual studio express 2012 for windows desktop 
+Windows - Install visual studio express 2012/2013 for windows desktop 
 http://www.microsoft.com/visualstudio/eng/products/visual-studio-express-for-windows-desktop.
-Or try mono develop http://monodevelop.com/Download.
+Or try MonoDevelop http://monodevelop.com/Download.  Or try Xamarin Studio http://xamarin.com/studio.
 
 Linux - Install MonoDevelop and vbnc.
 You should be able to find these in your package management system.  Alternatively you can try http://monodevelop.com/Download and see if they have updated packages.
 
-OS X - Install MonoDevelop and vbnc.
-http://monodevelop.com/Download
+OS X - Install MonoDevelop and vbnc http://monodevelop.com/Download.  Or try Xamarin Studio Or try Xamarin Studio http://xamarin.com/studio.
