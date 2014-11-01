@@ -19,7 +19,7 @@ See the screenshot below for how this should look or see the example code with l
 
 
 # Enable Option Script
-To enable option strict right click the project in mono develop and select "Options"
+To enable option strict right click the project in MonoDevelop/Xamarin Studio and select "Options"
 ![Menu](Chapter001-Application-001.png)
 
 Once the options are opened go to the Build -> General tab.  Find "Option Strict" and make sure it is set to "On".  This will help catch a lot of errors and help enforce good coding habits.  It is also a requirement to make sure your code can compile using mono (means Mac and Linux support).
