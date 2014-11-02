@@ -17,3 +17,5 @@ Class TvChannel
     CurrentShowLength
     CurrentShowStartTime
     ListOf(Shows)
+
+See https://github.com/majorsilence/VB-Notes/tree/master/VbBook1/Objects.
