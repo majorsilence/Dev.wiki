@@ -17,6 +17,50 @@ For the purpose of this example our object is going to
 be a tv show.  Tv shows have many different aspects to them
 so we create an object that represent them.
 
+```vb.net
+Public Class TVShow
+    Public Sub New()
+        MyBase.New
+    End Sub
+
+    ' All your code goes here
+
+End Class
+```
+Here we create a new class property (ShowName) as Public
+and a Private variable (_showName) that the property works
+with. Never declare a class variable as public. Always
+use a property or a function.
+I will not explain it here but I do encourage you
+to read some books on object oriented design.
+
+Private variables are accessible from any function in the class
+but cannot be accessed from other classes.
+
+``` vb.net
+Private _showName As String
+' Public properties can be accessed from any function inside the
+' class as well as other classes
+Public Property ShowName() As String
+	Get
+		' Inside the get part the private variable is returned.
+		' You can do anything you want here such as data validation
+		' before returning the data if you need or want.
+		Return _showName
+	End Get
+	Set(ByVal value As String)
+		' Inside the set part the private variable is set.
+		' You can do anything you want here such as data validation
+		' before the data is set.
+		If value.Trim = "" Then
+			Throw New Exception("ShowName cannot be empty")
+		End If
+		_showName = value
+	End Set
+End Property
+```
+
+
 You create a new instance of a class the same way you would
 with an Integer. You create a new instance like this
 ```vb.net
