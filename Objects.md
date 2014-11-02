@@ -1,8 +1,6 @@
-A short description of how you can create your own type objects and save in a separate files and compile multiple files into an executable.
+VB has built in types such as int, bool, string, and others.  Now it is time to create types that is more specific to your application
 
-Something actually practically and not class Cat and Dog or other silliness.
-
-Person → Employe → Salaried Employer, Contract Employee, Management Employee.  Member' derived from 'Person'. 'Employee' and 'Dependent' derived from 'Member' and so on. Actually 'Person' was just one of the classes that inherited from 'Entity'; 'Organization' was another.”
+For example if you are writing an application about tv channels/stations you probably do not want to use strings and integers.  It will be easier to think about stations and channels.  In VB and other object oriented languages we can define our own types and use them just like the built in types.
 
 Nice Example:
 TVChannel
