@@ -23,6 +23,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on using visual basic.
     * Ansible - Configuration Management
     * Vagrant
     * Docker
+    * NuGet
 * Services/Saemons
     * Windows Service
     * Linux Daemon
