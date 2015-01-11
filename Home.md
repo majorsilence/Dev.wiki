@@ -1,4 +1,4 @@
-Welcome to the VB-Notes wiki!  This will contain my notes on using visual basic.  It will be expanded to include c# once the vb notes are completed.
+Welcome to my DotNetDev wiki!  This will contain my notes on using visual basic.  It will be expanded to include c# once the vb notes are completed.
 
 * Section 1 - Basics
     * [Introduction](https://github.com/majorsilence/VB-Notes/wiki/Introduction)
