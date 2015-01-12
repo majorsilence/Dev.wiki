@@ -16,6 +16,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on using visual basic.
     * Vagrant
     * Docker
     * NuGet
+    * OmniSharp
 * Services/Daemons
     * Windows Service
     * Linux Daemon
