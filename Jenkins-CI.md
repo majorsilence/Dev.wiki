@@ -14,4 +14,14 @@ apt-get install -y --force-yes jenkins
 # Install on Windows
 Download from http://mirrors.jenkins-ci.org/windows/latest and follow the instructions.
 
-# Configure after install
+# Configure after Install
+Jenkins will be accessible at http://localhost:8080.  Browse to it and configure however you want.
+
+## Security
+If you want you can add security.  An easy setup is:
+
+* Go to "Manage Jenkins -> Configure Global Security"
+* Check on "Enable Security"
+* Access Control, Security Realm, "Jenkins’ own user database"
+* Authorization "Logged-in users can do anything"
+* Add a user (make sure the user is created first)
