@@ -44,6 +44,11 @@ Those you will probably want with every install.  Other plugins that are very us
 * Publish Over SSH
 * ThinBackup
 
-### Git
+### Global Configure (eg. git, ssh, email, urls, credentials, etc.)
 
-### MsBuild
+Browse to the Configure System section "Manage Jenkins -> Configure System".  Fill in your
+* Email settings
+* MsBuild settings
+* Git credentials
+* Ssh sites and credentials
+* Anything else you want to work
