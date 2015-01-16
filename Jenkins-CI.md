@@ -36,7 +36,13 @@ Browse to the plugin sections "Manage Jenkins -> Manage Plugins -> Available" an
 * MSBuild plugin
 
 Those you will probably want with every install.  Other plugins that are very useful include
-*
+* Build Monitor Plugin
+* Build Pipeline Plugin
+* Copy Artifact Plugin
+* Github Pull Request Builder
+* Parameterized Trigger plugin
+* Publish Over SSH
+* ThinBackup
 
 ### Git
 
