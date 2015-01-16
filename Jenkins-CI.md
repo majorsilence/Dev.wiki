@@ -52,3 +52,15 @@ Browse to the Configure System section "Manage Jenkins -> Configure System".  Fi
 * Git credentials
 * Ssh sites and credentials
 * Anything else you want to work
+
+# Build Pipeline
+It is easy to create multiple jobs that all each other.  For example "Job 1 -> Job 2 -> Job 3".  You will want the "Parameterized trigger plugin", "Copy Artifact Plugin", and "Build Pipeline Plugin" installed.
+
+On the dashboard create a new view.  If the build pipeline is installed there is a "Build Pipeline View", choose it and create your pipeline.  Once the pipeline view is created you can add jobs to it.
+
+To have one job call another job, the first job in the post build action add "trigger parameterized build on other project".  I generally like the following settings.
+* Enter the name of the next job to build (You have created one, yes?)
+* Trigger when job is stable
+* Add predefined parameters 
+    * ARTIFACT_BUILD_NUMBER=$BUILD_NUMBER
+    * The above (ARTIFACT_BUILD_NUMBER) will become an environment variable available in the called job
