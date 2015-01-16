@@ -25,3 +25,19 @@ If you want you can add security.  An easy setup is:
 * Access Control, Security Realm, "Jenkins’ own user database"
 * Authorization "Logged-in users can do anything"
 * Add a user (make sure the user is created first)
+
+## Plugins
+You will what to install a few plugins to use jenkins with most projects.
+
+Browse to the plugin sections "Manage Jenkins -> Manage Plugins -> Available" and install
+* Git Plugin
+* Github Plugin
+* Nunit Plugin
+* MSBuild plugin
+
+Those you will probably want with every install.  Other plugins that are very useful include
+*
+
+### Git
+
+### MsBuild
