@@ -12,7 +12,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * [Audit Database Changes - In Code](https://github.com/majorsilence/DotNetDev/wiki/Database-Audit-Changes)
 * DevOps
     * [Build and CI - Jenkins](https://github.com/majorsilence/DotNetDev/wiki/Jenkins-CI)
-    * Ansible - Configuration Management - SSH
+    * [Ansible - Configuration Management - SSH](https://github.com/majorsilence/DotNetDev/wiki/Ansible---Configuration-Management---SSH)
     * Vagrant
     * Docker
     * NuGet
