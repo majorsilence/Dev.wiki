@@ -1,5 +1,6 @@
 # SSH Setup
-write me
+On linux follow instructions at https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2.
+On windows follows instructions at https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-putty-on-digitalocean-droplets-windows-users.
 
 # Ansible with Username 
 Not recommend.  Use ssh keys instead.
