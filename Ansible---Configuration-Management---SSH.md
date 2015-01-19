@@ -15,8 +15,15 @@ ssh-copy-id user@123.45.56.78
 
 You can now connect using ssh without a username and password.
 
+# Ansible Install
 
-# Ansible with Username 
+# Create Playbook
+
+# Run Ansible
+
+
+# Various Configs
+## Ansible with Username 
 Not recommend.  Use ssh keys instead.
 
 Use the --ask-pass option to use username and password instead of ssh key.
@@ -25,12 +32,10 @@ Use the --ask-pass option to use username and password instead of ssh key.
 ansible-playbook playbook.yml --ask-pass --user=TheUserName -i /path/to/hosts/file
 ```
 
-# Parallelism
+## Parallelism
 -f 10 parallelism level of 10 servers at once.  Replace 10 with however many servers to want to run at the same time.
 
-
-
-# Ansible SSH problems with Vagrant
+## Ansible SSH problems with Vagrant
 
 For example you get the message.
 """
