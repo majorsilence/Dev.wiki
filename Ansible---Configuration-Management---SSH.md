@@ -16,6 +16,15 @@ ssh-copy-id user@123.45.56.78
 You can now connect using ssh without a username and password.
 
 # Ansible Install
+See http://docs.ansible.com/intro_installation.html.
+
+Ubuntu install
+```bash
+sudo apt-get install -y software-properties-common
+sudo apt-add-repository -y ppa:ansible/ansible
+sudo apt-get update
+sudo apt-get install -y ansible
+```
 
 # Create Playbook
 
