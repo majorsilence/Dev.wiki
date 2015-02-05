@@ -18,13 +18,21 @@ You can now connect using ssh without a username and password.
 # Ansible Install
 See http://docs.ansible.com/intro_installation.html.
 
-Ubuntu install
+## Ubuntu install
 ```bash
 sudo apt-get install -y software-properties-common
 sudo apt-add-repository -y ppa:ansible/ansible
 sudo apt-get update
 sudo apt-get install -y ansible
 ```
+
+## Target Windows
+If you want to target windows you will also need to install the following:
+```bash
+sudo apt-get install -y python-pip
+pip install http://github.com/diyan/pywinrm/archive/master.zip#egg=pywinrm
+```
+You will also need to make sure the windows machine is [properly prepped](http://docs.ansible.com/intro_windows.html#windows-system-prep).
 
 # Create Playbook
 
