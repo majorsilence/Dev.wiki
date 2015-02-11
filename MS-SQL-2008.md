@@ -1,5 +1,11 @@
 SqlCommand, SqlConnection, SqlDataAdapter, SqlTransaction, Parametrized Queries, DataTable, DataSet, Stored Procedure Calls
 
+# Command Line
+If you want to run any sql from the command line you can do it like this.
+```bat
+sqlcmd -E -S TheSql Server -d master -Q "THE SQL GOES HERE"
+```
+
 # Backup Database
 ```powershell
 BACKUP DATABASE DatabaseName TO DISK = 'D:\DatabaseNameBackupName.bak';
