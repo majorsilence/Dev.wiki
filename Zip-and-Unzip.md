@@ -10,9 +10,19 @@ Install-Package DotNetZip
 # Unzip
 ``` C# 
 using Ionic.Zip;
+
 ...
 
-
+string zipToUnpack = "ZipToUnpack.zip";
+string unpackDirectory = "TheExtractionFolder";
+using (ZipFile zip1 = ZipFile.Read(zipToUnpack))
+{
+    // Unzip all files
+    foreach (ZipEntry e in zip1)
+    {
+      e.Extract(unpackDirectory, ExtractExistingFileAction.OverwriteSilently);
+    }
+ }
 
 
 ```
