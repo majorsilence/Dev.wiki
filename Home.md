@@ -17,7 +17,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * SaltStack - Configuration Management
     * Vagrant
     * Docker
-    * NuGet
+    * [NuGet](https://github.com/majorsilence/DotNetDev/wiki/NuGet)
     * OmniSharp
 * Services/Daemons
     * Windows Service
