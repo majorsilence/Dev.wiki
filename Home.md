@@ -11,8 +11,10 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * [Microsoft Server Management Objects - Windows Platform Only](https://github.com/majorsilence/DotNetDev/wiki/Microsoft-Server-Management-Objects)
     * [Audit Database Changes - In Code](https://github.com/majorsilence/DotNetDev/wiki/Database-Audit-Changes)
 * DevOps
+    * [SSH](https://github.com/majorsilence/DotNetDev/wiki/SSH)
     * [Build and CI - Jenkins](https://github.com/majorsilence/DotNetDev/wiki/Jenkins-CI)
-    * [Ansible - Configuration Management - SSH](https://github.com/majorsilence/DotNetDev/wiki/Ansible---Configuration-Management---SSH)
+    * [Ansible - Configuration Management](https://github.com/majorsilence/DotNetDev/wiki/Ansible---Configuration-Management---SSH)
+    * SaltStack - Configuration Management
     * Vagrant
     * Docker
     * NuGet
@@ -61,7 +63,6 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
         * [Reflection](https://github.com/majorsilence/DotNetDev/wiki/Reflection)
         * [Encryption and Hashes](https://github.com/majorsilence/DotNetDev/wiki/Encryption-and-Hashes)
         * [Zip and Unzip](https://github.com/majorsilence/DotNetDev/wiki/Zip-and-Unzip)
-        * [SSH](https://github.com/majorsilence/DotNetDev/wiki/SSH)
         * [Firewalls - Windows Platform Only](https://github.com/majorsilence/DotNetDev/wiki/Firewalls)
         * [Internet - Downloads, Uploads](https://github.com/majorsilence/DotNetDev/wiki/Internet)
         * [Custom Events](https://github.com/majorsilence/DotNetDev/wiki/Custom-Events)
