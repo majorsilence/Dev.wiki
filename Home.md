@@ -15,7 +15,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * [Build and CI - Jenkins](https://github.com/majorsilence/DotNetDev/wiki/Jenkins-CI)
     * [Ansible - Configuration Management](https://github.com/majorsilence/DotNetDev/wiki/Ansible---Configuration-Management---SSH)
     * SaltStack - Configuration Management
-    * Vagrant
+    * [Vagrant](https://github.com/majorsilence/DotNetDev/wiki/Vagrant)
     * Docker
     * [NuGet](https://github.com/majorsilence/DotNetDev/wiki/NuGet)
     * OmniSharp
