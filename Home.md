@@ -17,6 +17,8 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * SaltStack - Configuration Management
     * [Vagrant](https://github.com/majorsilence/DotNetDev/wiki/Vagrant)
     * Docker
+    * [Cron](https://github.com/majorsilence/DotNetDev/wiki/Cron)
+* Other
     * [NuGet](https://github.com/majorsilence/DotNetDev/wiki/NuGet)
     * OmniSharp
 * Services/Daemons
