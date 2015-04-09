@@ -23,3 +23,12 @@ If you want to move the internal files
 ```powershell
 RESTORE DATABASE DatabaseName FROM DISK = 'c:\DatabaseNameBackupNamebak' WITH MOVE 'DatabaseName_Data' TO 'c:\data\DatabaseName_data.mdf', MOVE 'DatabaseName_Log' TO 'c:\data\DatabaseName_log.ldf', REPLACE;
 ```
+
+# Mix Legacy ADO.net with Entity Framework 6
+How to mix entity framework with ado.net.  Lets say you have existing code using SqlConnection and SqlTransaction.  You are now modifying it but want to start using entity framework without rewriting all of the database access to use entity framework.  You want to do it peace by peace.  You can use a regular SqlConnection with entity framework.  You can create a EntityConnection from SqlConnection.
+
+## Create Connection
+
+## Use Transaction
+
+
