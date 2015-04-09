@@ -45,4 +45,9 @@ public static System.Data.Common.DbConnection EntityFromSqlConnection(SqlConnect
 
 ## Use Transaction
 
+If you have a entity connection context and want the connection to use an existing transaction use context.Database.UseTransaction(your transaction).
+
+```c#
+context.Database.UseTransaction(txn);
+```
 
