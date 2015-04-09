@@ -29,6 +29,20 @@ How to mix entity framework with ado.net.  Lets say you have existing code using
 
 ## Create Connection
 
+```c#
+public static System.Data.Common.DbConnection EntityFromSqlConnection(SqlConnection cn)
+{
+	var wrkspace = new System.Data.Entity.Core.Metadata.Edm.MetadataWorkspace(new string[] {
+		"res://*/YourModelName.csdl",
+		"res://*/YourModelName.ssdl",
+		"res://*/YourModelName.msl"
+	}, new System.Reflection.Assembly[] { System.Reflection.Assembly.GetAssembly(typeof(YourModelAssembly)) });
+
+	return new EntityConnection(wrkspace, cn);
+}
+
+```
+
 ## Use Transaction
 
 
