@@ -21,6 +21,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
 * Other
     * [NuGet](https://github.com/majorsilence/DotNetDev/wiki/NuGet)
     * OmniSharp
+    * [Grep](https://github.com/majorsilence/DotNetDev/wiki/Grep)
 * Services/Daemons
     * Windows Service
     * Linux Daemon
