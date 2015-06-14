@@ -18,6 +18,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * [Vagrant](https://github.com/majorsilence/DotNetDev/wiki/Vagrant)
     * Docker
     * [Cron](https://github.com/majorsilence/DotNetDev/wiki/Cron)
+    * [Fail2Ban](https://github.com/majorsilence/DotNetDev/wiki/Fail2ban)
 * Other
     * [NuGet](https://github.com/majorsilence/DotNetDev/wiki/NuGet)
     * OmniSharp
