@@ -17,7 +17,7 @@ This will help protect linux systems from brute force attacks against
 * nagios
 * Others
 
-The nginx project also includes a filter
+See [fail2ban nginx](https://rtcamp.com/tutorials/nginx/fail2ban/) for a nginx filter.
 
 Please configure by modifying the /etc/fail2ban/jail.local file.
 
