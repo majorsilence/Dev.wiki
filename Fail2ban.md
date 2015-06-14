@@ -2,10 +2,28 @@ Configure [fail2ban](https://github.com/fail2ban/fail2ban), an intrusion prevent
 
 This will help protect linux systems from brute force attacks against
 * ssh
+* apache
+* php
+* lighttpd
+* mail servers
+    * check jail.local for available options
+* ftp servers
+    * check jail.local for available options
+* proxy servers
+    * check jail.local for available options
+* name servers
+    * check jail.local for available options
+* mysql
+* nagios
+* Others
+
+The nginx project also includes a filter
+
+Please configure by modifying the /etc/fail2ban/jail.local file.
 
 You can also write custom filters if you so choose.
 
-Please configure by modifying the /etc/fail2ban/jail.local file.
+
 
 ```bash
 #!/usr/bin/env bash
