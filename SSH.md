@@ -64,7 +64,7 @@ configuressh()
 	echo "HostbasedAuthentication no" >> /etc/ssh/sshd_config
 	echo "PermitEmptyPasswords no" >> /etc/ssh/sshd_config
 	echo "ChallengeResponseAuthentication no" >> /etc/ssh/sshd_config
-	echo "PasswordAuthentication yes" >> /etc/ssh/sshd_config
+	echo "PasswordAuthentication no" >> /etc/ssh/sshd_config
 	echo "X11Forwarding no" >> /etc/ssh/sshd_config
 	echo "X11DisplayOffset 10" >> /etc/ssh/sshd_config
 	echo "PrintMotd no" >> /etc/ssh/sshd_config
