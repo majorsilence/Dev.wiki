@@ -6,7 +6,7 @@ Quick tutorial for creating key on client and copying to the server.
 
 Create key
 ```bash
-ssh-keygen -t rsa
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
 Copy the key to the server.  Obviously replace the IP with address of you servers.
 ```bash
