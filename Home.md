@@ -9,6 +9,7 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * Postgresql
     * [Microsoft Server Management Objects - Windows Platform Only](https://github.com/majorsilence/DotNetDev/wiki/Microsoft-Server-Management-Objects)
     * [Audit Database Changes - In Code](https://github.com/majorsilence/DotNetDev/wiki/Database-Audit-Changes)
+    * [Dapper Micro ORM](https://github.com/majorsilence/DotNetDev/wiki/Dapper-Micro-ORM)
 * DevOps
     * [SSH](https://github.com/majorsilence/DotNetDev/wiki/SSH)
     * [Build and CI - Jenkins](https://github.com/majorsilence/DotNetDev/wiki/Jenkins-CI)
