@@ -39,4 +39,25 @@ To bring up this new virtual machine, in the same folder as your Vagrantfile, op
 vagrant up
 ```
 
+To delete the virtual machine run
+```bash
+vagrant destroy -f
+```
+
+To rerun the bootstrap script on a running vm run
+```bash
+vagrant provision
+```
+
+To reload the vm config options from the Vagrant file on a runnint vm
+```bash
+vagrant reload
+```
+
+To shutdown a vm run
+```bash
+vagrant halt
+```
+
+
 This will bring up the virtual machine and run your bootstrap file.
