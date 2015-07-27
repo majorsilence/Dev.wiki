@@ -12,6 +12,10 @@ Copy the key to the server.  Obviously replace the IP with address of you server
 ```bash
 ssh-copy-id user@123.45.56.78
 ```
+Alternative copy the key to the server.
+```bash
+cat ~/.ssh/id_rsa.pub | ssh user@123.45.56.78 "mkdir -p ~/.ssh && cat >>  ~/.ssh/authorized_keys"
+```
 
 You can now connect using ssh without a username and password.
 
