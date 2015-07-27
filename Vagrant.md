@@ -22,6 +22,7 @@ Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
   # please see the online documentation at vagrantup.com.
   config.vm.define "website" do |website|
     website.vm.box = "trusty64"
+    website.vm.provision :shell, :path => "bootstrap.sh"
     website.vm.synced_folder "./", "/sites"
     website.vm.box_url = "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box"
     website.vm.network :forwarded_port, guest: 80, host: 7081
