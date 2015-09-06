@@ -33,8 +33,8 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
     * XWT
     * GTK#
     * [Automated Testing - LDTP](https://github.com/majorsilence/DotNetDev/wiki/Automated-Testing-LDTP)
-* Basics
-    * Intro
+* Visual Basic
+    * Introduction
         * [Introduction](https://github.com/majorsilence/DotNetDev/wiki/Introduction)
         * [Setup](https://github.com/majorsilence/DotNetDev/wiki/Setup)
         * [Program the First](https://github.com/majorsilence/DotNetDev/wiki/Program-The-First)
@@ -63,7 +63,9 @@ Welcome to my DotNetDev wiki!  This will contain my notes on all things .net dev
         * [Localization](https://github.com/majorsilence/DotNetDev/wiki/Localization)
         * [Rounding](https://github.com/majorsilence/DotNetDev/wiki/Rounding)
         * [Doubles are Bad - Financial Calculations](https://github.com/majorsilence/DotNetDev/wiki/Doubles-are-Bad)
-    * Misc Stuff
+* C# Introduction
+    * Write me
+* Misc Stuff
         * [Reflection](https://github.com/majorsilence/DotNetDev/wiki/Reflection)
         * [Encryption and Hashes](https://github.com/majorsilence/DotNetDev/wiki/Encryption-and-Hashes)
         * [Zip and Unzip](https://github.com/majorsilence/DotNetDev/wiki/Zip-and-Unzip)
