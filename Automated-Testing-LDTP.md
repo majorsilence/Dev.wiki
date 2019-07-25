@@ -4,7 +4,7 @@ write me
 
 # Windows - Basic Setup
 
-Download from http://cobra.codeplex.com/ and install
+Download install
 Example code https://github.com/ldtp/cobra/tree/master/Example/VB.NET/TestLdtpClient_by_VB
 
 Add as reference to project C:\Program Files (x86)\VMware\CobraWinLDTP\Ldtp.dll
